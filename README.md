@@ -7,7 +7,7 @@
 
 - 🌱 I’m currently learning **c,python,html**
 
-- 💬 Ask me about **c,python,html**
+
 
 - 📫 How to reach me **pasindumaduranga2024@gmail.com**
 
