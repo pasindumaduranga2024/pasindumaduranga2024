@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="./banner.png" width="100%" alt="Neon Developer Portfolio Banner">
-</p>
+<div align="center">
+  <img src="https://github.com/pasindumaduranga2024/pasindumaduranga2024/blob/main/Neon Cyber Developer Portfolio Banner.png?raw=true" width="100%" />
+</div>
 
 # Hi there, I'm Pasindu 👋
 
